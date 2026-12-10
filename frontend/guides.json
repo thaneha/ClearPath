@@ -1,0 +1,1972 @@
+[
+ {
+  "id": "pan-apply",
+  "title": "Apply for a new PAN card",
+  "category": "PAN",
+  "summary": "Get your Permanent Account Number online. Instant e-PAN through the Income Tax portal is free if your mobile is linked to Aadhaar.",
+  "tags": [
+   "pan",
+   "permanent account number",
+   "e-pan",
+   "form 49a",
+   "tax",
+   "instant"
+  ],
+  "overview": {
+   "what": "PAN is a 10-character code (5 letters, 4 digits, 1 letter, e.g. ABCDE1234F) issued by the Income Tax Department. It is your tax identity and banks ask for it for KYC, large deposits, investments, and loans.",
+   "who": "Any Indian citizen who does not already have a PAN. One person can hold only one PAN; having two is an offence.",
+   "how_it_works": [
+    "You prove who you are: online with Aadhaar OTP (e-KYC), or on paper Form 49A with document copies.",
+    "The Income Tax Department checks your details against Aadhaar and allots the PAN.",
+    "You download an e-PAN (a digitally signed PDF that is legally valid). A plastic card is posted only if you ordered one."
+   ],
+   "time": "Instant e-PAN: usually minutes to a few hours. Physical card: typically a couple of weeks, depending on post.",
+   "cost": "Instant e-PAN on the Income Tax portal is free. A physical card via Protean (NSDL) or UTIITSL has a fee shown on screen before you pay; only pay on those official pages."
+  },
+  "before_you_start": [
+   "Make sure you do not already have a PAN: use 'Know Your PAN' on the Income Tax e-filing site.",
+   "Check your mobile number is linked to Aadhaar; the OTP goes only to that number.",
+   "Keep your Aadhaar card handy and note the exact spelling of your name and date of birth on it.",
+   "Type the website address yourself. Do not click ads or links in messages; fake PAN sites charge extra and steal data."
+  ],
+  "documents": [
+   "Aadhaar number and Aadhaar-linked mobile for Instant e-PAN",
+   "Proof of identity, address and date of birth for Form 49A, as listed on the official application site",
+   "Recent photograph and signature if requested for a physical PAN card"
+  ],
+  "steps": [
+   {
+    "t": "Decide which route you need",
+    "d": "Choose Instant e-PAN (Income Tax portal) if you only need a PDF quickly and your Aadhaar mobile is linked. Choose Form 49A on Protean (NSDL) or UTIITSL if you also want a plastic card or do not have Aadhaar e-KYC.",
+    "why": "Both routes give the same PAN number; only speed, fee and delivery differ.",
+    "watch": "Do not apply on more than one route. A second application can create a duplicate PAN."
+   },
+   {
+    "t": "Open the official website",
+    "d": "Type incometax.gov.in in the browser address bar and press Enter. Look for the padlock and the .gov.in address. For card applications type the Protean or UTIITSL address from the links below.",
+    "why": "Look-alike websites collect Aadhaar details and money.",
+    "watch": "No official site asks for payment for Instant e-PAN."
+   },
+   {
+    "t": "Start the application",
+    "d": "On the Income Tax site choose 'Instant e-PAN', then 'Get New e-PAN'. On Protean or UTIITSL choose 'New PAN – Indian Citizen (Form 49A)'.",
+    "why": "These are the entry points for first-time applicants; 'Reprint' and 'Correction' are different options.",
+    "watch": "Pick Form 49A for Indian citizens; Form 49AA is for foreigners."
+   },
+   {
+    "t": "Enter your Aadhaar number and give consent",
+    "d": "Type the 12-digit Aadhaar number, tick the consent boxes after reading them, and continue.",
+    "why": "The department fetches your name, date of birth, gender and address from Aadhaar so you do not retype them.",
+    "watch": "Enter Aadhaar only on the official site, never over phone, WhatsApp or e-mail."
+   },
+   {
+    "t": "Verify with the OTP",
+    "d": "A 6-digit OTP arrives by SMS on the Aadhaar-linked mobile. Enter it within the time shown.",
+    "why": "This proves you control that Aadhaar.",
+    "watch": "No OTP? Your mobile is probably not linked. Fix that at an Aadhaar centre first. Never tell the OTP to anyone."
+   },
+   {
+    "t": "Review every detail carefully",
+    "d": "Compare name, date of birth, gender and address on screen with your Aadhaar. Add your e-mail address if asked, and for Form 49A fill the remaining fields (see the sample form below).",
+    "why": "Whatever you confirm is printed on the PAN. Errors need a separate correction request later.",
+    "watch": "Do not change your name to a different spelling from Aadhaar; mismatches cause rejection."
+   },
+   {
+    "t": "Submit and save the acknowledgement",
+    "d": "Submit. Write down or screenshot the 15-digit acknowledgement number.",
+    "why": "You need it to track status and to download the e-PAN.",
+    "watch": "For card orders, payment is only on the official payment gateway page of that site."
+   },
+   {
+    "t": "Download your e-PAN",
+    "d": "On the Income Tax portal use 'Check Status / Download PAN' with your Aadhaar number and OTP. Save the PDF in two places (phone and DigiLocker or e-mail).",
+    "why": "The e-PAN PDF is valid for banking and tax purposes.",
+    "watch": "The PDF may be password protected; the password is normally your date of birth in DDMMYYYY format. Check the on-screen message."
+   }
+  ],
+  "after": [
+   "Link PAN with Aadhaar if the portal does not do it automatically (see the 'Link PAN with Aadhaar' guide).",
+   "Share your PAN only on official bank, tax or employer forms.",
+   "Check that the card or PDF details match your documents; request a correction quickly if not."
+  ],
+  "form_tips": [
+   "Spell your name exactly as on Aadhaar.",
+   "Use your own mobile and e-mail, not an agent's.",
+   "Father's name is compulsory for individuals; mother's name is optional.",
+   "Choose the jurisdiction (Area/AO code) from the site's lookup list; do not guess numbers."
+  ],
+  "problems": [
+   {
+    "q": "I did not get an OTP",
+    "a": "1) Check the phone has signal and SMS is not blocked by DND. 2) Wait a few minutes and request once more. 3) If still nothing, the mobile is not linked to Aadhaar: update it at an Aadhaar centre (or via the UIDAI site) and retry in a day or two."
+   },
+   {
+    "q": "My name or date of birth differs between Aadhaar and my documents",
+    "a": "Correct the wrong record first. If Aadhaar is wrong, use the Aadhaar update guide. If your other documents are wrong, correct them, then apply for PAN."
+   },
+   {
+    "q": "The site says Aadhaar is already linked to a PAN",
+    "a": "You may already have a PAN. Use 'Know Your PAN' or 'Verify PAN'. Do not apply again; use reprint or correction if you need changes."
+   },
+   {
+    "q": "Someone is asking me money to 'speed up' my PAN",
+    "a": "Do not pay. Instant e-PAN is free and no officer or agent can speed it up for a fee. Report fraud at cybercrime.gov.in or call 1930."
+   }
+  ],
+  "sample_forms": [
+   {
+    "id": "epan",
+    "title": "Instant e-PAN page (Income Tax portal)",
+    "links": [
+     "https://www.incometax.gov.in/"
+    ],
+    "note": "Illustrative mock-up of the screens you move through. The real page layout and wording may differ. All values are fictional.",
+    "fields": [
+     {
+      "l": "Aadhaar number",
+      "ex": "XXXX XXXX 1234 (your 12 digits)",
+      "h": "12-digit number from your Aadhaar card",
+      "x": "Enter digits only; do not add spaces if the box rejects them.",
+      "req": true
+     },
+     {
+      "l": "Consent / declaration tick-boxes",
+      "ex": "✔ I have read and agree",
+      "h": "Tick after reading what is being shared",
+      "req": true
+     },
+     {
+      "l": "OTP",
+      "ex": "6-digit code from SMS",
+      "h": "Code sent to Aadhaar-linked mobile",
+      "x": "Expires in a few minutes; ask for a new one if it does.",
+      "req": true
+     },
+     {
+      "l": "E-mail address",
+      "ex": "asha.kumar@example.com",
+      "h": "Your own e-mail, to receive the e-PAN",
+      "x": "A typo here means you may not receive the PDF.",
+      "req": false
+     }
+    ]
+   },
+   {
+    "id": "f49a",
+    "title": "Form 49A: new PAN for Indian citizens (Protean / UTIITSL)",
+    "links": [
+     "https://www.onlineservices.nsdl.com/paam/requestAndDownloadEPAN.html",
+     "https://www.pan.utiitsl.com/PAN/"
+    ],
+    "note": "Simplified mock-up of the commonly asked Form 49A fields. The official form has more boxes and may change; follow the on-screen instructions. All values are fictional.",
+    "fields": [
+     {
+      "l": "Full name (Surname / First / Middle)",
+      "ex": "Surname: KUMAR · First: ASHA · Middle: (blank)",
+      "h": "Exactly as on Aadhaar",
+      "x": "Do not use Mr/Ms/Dr titles.",
+      "req": true
+     },
+     {
+      "l": "Name to print on card",
+      "ex": "ASHA KUMAR",
+      "h": "Short form of your name, letters only",
+      "req": true
+     },
+     {
+      "l": "Gender",
+      "ex": "Female",
+      "h": "As on Aadhaar",
+      "req": true
+     },
+     {
+      "l": "Date of birth",
+      "ex": "14/08/1998",
+      "h": "DD/MM/YYYY as on Aadhaar",
+      "x": "Wrong birth date is the most common correction request.",
+      "req": true
+     },
+     {
+      "l": "Father's name",
+      "ex": "RAMESH KUMAR",
+      "h": "Compulsory for individuals, including married women",
+      "x": "Do not write your husband's name here.",
+      "req": true
+     },
+     {
+      "l": "Mother's name",
+      "ex": "(optional)",
+      "h": "Fill only if you want it printed",
+      "req": false
+     },
+     {
+      "l": "Status of applicant",
+      "ex": "Individual",
+      "h": "Choose 'Individual' for yourself",
+      "req": true
+     },
+     {
+      "l": "Address for communication",
+      "ex": "12, Gandhi Street, Adyar, Chennai, Tamil Nadu – 600020",
+      "h": "Where the card should be posted; pick Residence or Office",
+      "x": "Use the PIN code of this address.",
+      "req": true
+     },
+     {
+      "l": "Mobile number and e-mail",
+      "ex": "9XXXXXXXXX · asha.kumar@example.com",
+      "h": "Your own number; alerts and OTP come here",
+      "req": true
+     },
+     {
+      "l": "Aadhaar number",
+      "ex": "XXXX XXXX 1234",
+      "h": "12 digits; used for e-KYC",
+      "req": true
+     },
+     {
+      "l": "Source of income",
+      "ex": "Salary",
+      "h": "Choose what applies: salary, business, capital gains, no income, etc.",
+      "req": true
+     },
+     {
+      "l": "Area code / AO type / Range / AO number",
+      "ex": "(chosen from the site's list for your city)",
+      "h": "Use the lookup list for your city; do not guess",
+      "x": "If unsure, pick by your residence city from the list on the site.",
+      "req": true
+     },
+     {
+      "l": "Proof of identity, address, date of birth",
+      "ex": "Aadhaar",
+      "h": "Select the document you are using",
+      "req": true
+     },
+     {
+      "l": "Declaration: place, date, signature",
+      "ex": "Chennai · 25/10/2026 · (scanned signature)",
+      "h": "Sign inside the box in blue/black ink",
+      "x": "Signature should not touch the border.",
+      "req": true
+     }
+    ]
+   }
+  ],
+  "official_links": [
+   {
+    "label": "Income Tax e-Filing portal (Instant e-PAN)",
+    "url": "https://www.incometax.gov.in/"
+   },
+   {
+    "label": "Protean (NSDL) PAN services",
+    "url": "https://www.onlineservices.nsdl.com/paam/requestAndDownloadEPAN.html"
+   },
+   {
+    "label": "UTIITSL PAN services",
+    "url": "https://www.pan.utiitsl.com/PAN/"
+   }
+  ],
+  "last_verified": "2026-10-25"
+ },
+ {
+  "id": "pan-aadhaar-link",
+  "title": "Link PAN with Aadhaar",
+  "category": "PAN",
+  "summary": "Linking connects your tax identity to your Aadhaar. An unlinked PAN can become inoperative, which can block tax filing and some banking.",
+  "tags": [
+   "pan",
+   "aadhaar",
+   "link",
+   "inoperative",
+   "status"
+  ],
+  "overview": {
+   "what": "A one-time online process that tells the Income Tax Department that this PAN and this Aadhaar belong to the same person.",
+   "who": "Anyone holding both PAN and Aadhaar, unless the law exempts them (check the portal's current rules).",
+   "how_it_works": [
+    "You enter PAN, Aadhaar and name on the e-filing site.",
+    "The system matches them against Aadhaar and PAN records.",
+    "If matched, you may be asked to pay a fee and then linking is queued; status shows 'linked' after processing."
+   ],
+   "time": "Immediate request; processing may take from hours to several days.",
+   "cost": "A fee may apply for late linking. The portal shows the current amount; pay only there."
+  },
+  "before_you_start": [
+   "Find your PAN and Aadhaar side by side and compare name, date of birth and gender.",
+   "Keep your Aadhaar-linked mobile with you for the OTP.",
+   "If you do not remember the PAN, use 'Know Your PAN' on the same site."
+  ],
+  "documents": [
+   "PAN number or card",
+   "Aadhaar number",
+   "Aadhaar-linked mobile for OTP",
+   "Payment receipt (challan) if the portal requires a fee"
+  ],
+  "steps": [
+   {
+    "t": "Open the e-filing site",
+    "d": "Type incometax.gov.in and find 'Link Aadhaar' in the quick links.",
+    "why": "This is the only official place to link.",
+    "watch": "Ignore SMS or e-mail links claiming 'PAN blocked, click here'."
+   },
+   {
+    "t": "Enter PAN, Aadhaar and name",
+    "d": "Fill PAN, the 12-digit Aadhaar and your name as printed on Aadhaar.",
+    "why": "The system matches them with the Aadhaar database.",
+    "watch": "Use the Aadhaar spelling, not the PAN spelling, in the name box."
+   },
+   {
+    "t": "Validate with the OTP",
+    "d": "Enter the OTP received on the Aadhaar-linked mobile.",
+    "why": "Confirms you own the Aadhaar.",
+    "watch": "Never read out the OTP to a caller."
+   },
+   {
+    "t": "Pay the fee if the page asks",
+    "d": "Follow the on-screen payment steps and keep the receipt (challan). Then return and submit the link request.",
+    "why": "A fee can apply depending on when you link.",
+    "watch": "Use only the official payment gateway shown inside the portal."
+   },
+   {
+    "t": "Check the status",
+    "d": "After a few days use 'Link Aadhaar Status' with PAN and Aadhaar.",
+    "why": "Confirms the request succeeded.",
+    "watch": "If it says 'details do not match', correct the wrong record, then link again."
+   }
+  ],
+  "after": [
+   "Save a screenshot of the success message.",
+   "Tell your bank if they asked you to link."
+  ],
+  "form_tips": [
+   "Name, date of birth and gender should match on both records.",
+   "Use the same name spelling as Aadhaar."
+  ],
+  "problems": [
+   {
+    "q": "Details do not match",
+    "a": "Find which record is wrong. Fix PAN details through a PAN correction request or Aadhaar details through an Aadhaar update, then try linking again."
+   },
+   {
+    "q": "Status stays 'pending' for a long time",
+    "a": "Wait about a week, check again, then contact the Income Tax helpdesk shown on the e-filing site."
+   }
+  ],
+  "sample_forms": [
+   {
+    "id": "link",
+    "title": "Link Aadhaar page (Income Tax portal)",
+    "links": [
+     "https://www.incometax.gov.in/"
+    ],
+    "note": "Illustrative mock-up. The real page may differ. All values are fictional.",
+    "fields": [
+     {
+      "l": "PAN",
+      "ex": "ABCDE1234F",
+      "h": "Your 10-character PAN",
+      "x": "Letter O and digit 0 are different.",
+      "req": true
+     },
+     {
+      "l": "Aadhaar number",
+      "ex": "XXXX XXXX 1234",
+      "h": "12 digits",
+      "req": true
+     },
+     {
+      "l": "Name as per Aadhaar",
+      "ex": "ASHA KUMAR",
+      "h": "Copy the spelling from your Aadhaar",
+      "x": "Mismatch is the top reason for failure.",
+      "req": true
+     },
+     {
+      "l": "Mobile number",
+      "ex": "9XXXXXXXXX",
+      "h": "The number linked to Aadhaar",
+      "req": true
+     },
+     {
+      "l": "OTP",
+      "ex": "6-digit code",
+      "h": "From SMS",
+      "req": true
+     }
+    ]
+   }
+  ],
+  "official_links": [
+   {
+    "label": "Income Tax e-Filing portal",
+    "url": "https://www.incometax.gov.in/"
+   }
+  ],
+  "last_verified": null
+ },
+ {
+  "id": "aadhaar-enrol",
+  "title": "Get a new Aadhaar (enrolment)",
+  "category": "Aadhaar",
+  "summary": "Enrolment is done in person at an Aadhaar centre where your photo, fingerprints and iris are captured.",
+  "tags": [
+   "aadhaar",
+   "uidai",
+   "enrolment",
+   "biometric",
+   "appointment"
+  ],
+  "overview": {
+   "what": "Aadhaar is a 12-digit unique ID issued by UIDAI. It is used for KYC with banks, SIM cards, subsidies and e-PAN.",
+   "who": "Any resident of India. Children can enrol too, with a parent or guardian.",
+   "how_it_works": [
+    "You visit an enrolment centre with original documents.",
+    "An operator enters your details, takes photo and biometrics, and you check the screen.",
+    "You get an acknowledgement slip with an enrolment ID; the Aadhaar letter or e-Aadhaar follows after UIDAI processes it."
+   ],
+   "time": "Visit takes about 30–60 minutes. Generation may take a few weeks; check status online.",
+   "cost": "Enrolment is free at official centres. Do not pay agents extra for it."
+  },
+  "before_you_start": [
+   "Collect original proof of identity, proof of address and proof of date of birth. The UIDAI site lists accepted documents.",
+   "Decide which mobile number to link and carry that phone.",
+   "Book an appointment on the myAadhaar site, or find a nearby centre."
+  ],
+  "documents": [
+   "Original proof of identity",
+   "Original proof of address",
+   "Original proof of date of birth",
+   "Mobile phone with the number you want linked",
+   "Photocopies of documents if requested by the centre"
+  ],
+  "steps": [
+   {
+    "t": "Find a centre and book a slot",
+    "d": "On the UIDAI sites use the appointment option, enter your city or PIN code, choose a centre, date and time.",
+    "why": "Booking reduces waiting time.",
+    "watch": "Use only the official UIDAI sites for centre lists."
+   },
+   {
+    "t": "Carry documents",
+    "d": "Take originals of identity, address and date-of-birth documents, plus one photocopy of each if asked.",
+    "why": "The operator verifies originals.",
+    "watch": "No document, no enrolment; ask the centre about 'introducer' options beforehand if you lack address proof."
+   },
+   {
+    "t": "Fill the enrolment form",
+    "d": "Write name, gender, date of birth, address, mobile number and e-mail (see the sample form).",
+    "why": "The operator types these into the system.",
+    "watch": "Use CAPITAL LETTERS and match documents exactly."
+   },
+   {
+    "t": "Check the screen before biometrics",
+    "d": "Read every entered detail on the operator's screen. Then photo, fingerprints and iris scan are taken.",
+    "why": "Data is hard to change after submission; you also get to correct typos here for free.",
+    "watch": "Tell the operator immediately about any spelling error."
+   },
+   {
+    "t": "Keep the acknowledgement slip",
+    "d": "The slip has your enrolment ID (EID) and date/time.",
+    "why": "Needed to track status and download e-Aadhaar.",
+    "watch": "Do not lose it; photograph it."
+   },
+   {
+    "t": "Check status and download",
+    "d": "After some days use 'Check Enrolment Status' on the UIDAI site with the EID, then download e-Aadhaar once available. The password is typically your name initials and birth year; the site explains it.",
+    "why": "e-Aadhaar is valid like the printed letter.",
+    "watch": "Use only the official UIDAI site."
+   }
+  ],
+  "after": [
+   "Link a working mobile number to Aadhaar.",
+   "Store e-Aadhaar in DigiLocker.",
+   "Lock your biometrics in myAadhaar if you want extra safety."
+  ],
+  "form_tips": [
+   "Enrolment is free at official centres.",
+   "Check spelling before biometrics are submitted.",
+   "Use a mobile number you will keep for years."
+  ],
+  "problems": [
+   {
+    "q": "Mobile number not linked",
+    "a": "Visit an Aadhaar centre to update it; this needs biometrics."
+   },
+   {
+    "q": "Spelling error in name",
+    "a": "Request a demographic update with a supporting document on the UIDAI site or at a centre."
+   },
+   {
+    "q": "Status shows rejected",
+    "a": "Re-enrol or follow the reason shown (commonly poor biometrics or document issues); the centre can help."
+   }
+  ],
+  "sample_forms": [
+   {
+    "id": "enrol",
+    "title": "Aadhaar enrolment / update form",
+    "links": [
+     "https://uidai.gov.in/"
+    ],
+    "note": "Illustrative mock-up of the information collected. The real paper form and operator screens differ. All values are fictional.",
+    "fields": [
+     {
+      "l": "Full name",
+      "ex": "ASHA KUMAR",
+      "h": "As on your identity document",
+      "x": "No titles, no initials unless on the document.",
+      "req": true
+     },
+     {
+      "l": "Gender",
+      "ex": "Female",
+      "h": "Male / Female / Transgender",
+      "req": true
+     },
+     {
+      "l": "Date of birth",
+      "ex": "14/08/1998",
+      "h": "Choose 'Verified' if you show a DOB proof, otherwise 'Declared'",
+      "x": "Declared DOB is harder to change later.",
+      "req": true
+     },
+     {
+      "l": "Address (C/o, house, street, locality, city, PIN)",
+      "ex": "C/o Ramesh Kumar, 12 Gandhi Street, Adyar, Chennai, Tamil Nadu 600020",
+      "h": "As on your address proof",
+      "x": "Add C/o only if the address document has it.",
+      "req": true
+     },
+     {
+      "l": "Mobile number",
+      "ex": "9XXXXXXXXX",
+      "h": "Number you will keep; OTPs come here",
+      "req": true
+     },
+     {
+      "l": "E-mail (optional)",
+      "ex": "asha.kumar@example.com",
+      "h": "Optional but useful",
+      "req": false
+     },
+     {
+      "l": "Documents presented",
+      "ex": "Identity: Passport · Address: Electricity bill · DOB: School certificate",
+      "h": "Pick from the accepted documents list",
+      "req": true
+     },
+     {
+      "l": "Resident declaration and signature",
+      "ex": "Signature / left thumb impression",
+      "h": "Sign after checking all details",
+      "req": true
+     }
+    ]
+   },
+   {
+    "id": "appt",
+    "title": "Book appointment page (myAadhaar)",
+    "links": [
+     "https://myaadhaar.uidai.gov.in/"
+    ],
+    "note": "Illustrative mock-up. The real site layout and steps may differ.",
+    "fields": [
+     {
+      "l": "City / PIN code",
+      "ex": "Chennai · 600020",
+      "h": "Where you want a centre",
+      "req": true
+     },
+     {
+      "l": "Centre",
+      "ex": "(choose from list)",
+      "h": "Pick the closest centre",
+      "req": true
+     },
+     {
+      "l": "Service",
+      "ex": "New Aadhaar enrolment",
+      "h": "Or select 'Update' if you already have Aadhaar",
+      "req": true
+     },
+     {
+      "l": "Date and time slot",
+      "ex": "Next available weekday morning",
+      "h": "Choose any free slot",
+      "req": true
+     },
+     {
+      "l": "Mobile number",
+      "ex": "9XXXXXXXXX",
+      "h": "To receive the booking confirmation",
+      "req": true
+     }
+    ]
+   }
+  ],
+  "official_links": [
+   {
+    "label": "UIDAI",
+    "url": "https://uidai.gov.in/"
+   },
+   {
+    "label": "myAadhaar portal",
+    "url": "https://myaadhaar.uidai.gov.in/"
+   }
+  ],
+  "last_verified": null
+ },
+ {
+  "id": "bank-account-open",
+  "title": "Open a basic savings bank account",
+  "category": "Banking",
+  "summary": "Banks must complete KYC (checking who you are and where you live). Jan Dhan accounts are designed for people with no bank account.",
+  "tags": [
+   "bank",
+   "savings",
+   "kyc",
+   "jan dhan",
+   "pmjdy",
+   "account"
+  ],
+  "overview": {
+   "what": "A savings account holds your money, gives a debit/RuPay card, and receives wages and government benefits.",
+   "who": "Any adult resident; minors can have accounts through a guardian. Jan Dhan (PMJDY) is for people who do not yet have an account.",
+   "how_it_works": [
+    "You choose a bank and account type, then fill an account opening form.",
+    "The bank verifies your KYC: identity, address, PAN or Form 60, photo.",
+    "The bank activates the account and gives you account number, passbook or card, and mobile banking set-up."
+   ],
+   "time": "Often the same day at a branch; a few days for cards.",
+   "cost": "Basic and Jan Dhan accounts are zero-balance; other accounts may need a minimum balance, so ask first."
+  },
+  "before_you_start": [
+   "Pick the bank branch close to your home or work.",
+   "Ask whether they offer a 'basic savings' or Jan Dhan account (zero balance).",
+   "Keep identity and address documents plus a passport-size photo ready."
+  ],
+  "documents": [
+   "One officially valid identity document (such as Aadhaar, passport, voter ID, driving licence or NREGA card)",
+   "PAN or Form 60",
+   "Additional address proof if the address on your identity document is outdated",
+   "Passport-size photograph"
+  ],
+  "steps": [
+   {
+    "t": "Choose the account type",
+    "d": "Ask the bank to explain charges, minimum balance, free withdrawals and card type for each account.",
+    "why": "Fees differ widely.",
+    "watch": "Choose Jan Dhan or basic savings if you want zero balance."
+   },
+   {
+    "t": "Collect documents",
+    "d": "Take one officially valid document (Aadhaar, passport, voter ID, driving licence or NREGA card), PAN or Form 60, and a photograph.",
+    "why": "This is the bank's KYC requirement.",
+    "watch": "If address on the ID is old, bring an additional address proof."
+   },
+   {
+    "t": "Fill the account opening form",
+    "d": "Write personal details, nominee, occupation and signature (see the sample form).",
+    "why": "These details are used for statements, alerts and legal matters.",
+    "watch": "Write clearly in block letters; use black or blue ink."
+   },
+   {
+    "t": "Complete KYC",
+    "d": "Show originals, give photo and signature, and agree to Aadhaar e-KYC or biometric verification where applicable. Some banks offer video KYC in their official app.",
+    "why": "KYC is mandatory under RBI rules.",
+    "watch": "Never share OTP, PIN or CVV with anyone, including 'bank staff'."
+   },
+   {
+    "t": "Add a nominee",
+    "d": "Write the name, relationship and date of birth of a person who should receive the money if something happens to you.",
+    "why": "Saves your family a long legal process.",
+    "watch": "Update the nominee when your life changes."
+   },
+   {
+    "t": "Receive account details and activate services",
+    "d": "Collect your account number, passbook or welcome kit, and debit card. Set up mobile banking inside the bank's official app and change the default PIN.",
+    "why": "Lets you use UPI and view your balance safely.",
+    "watch": "Download the app only from the official store link given by the bank."
+   }
+  ],
+  "after": [
+   "Deposit a small amount to test the account.",
+   "Note the branch IFSC code and keep it safe.",
+   "Register your mobile number for SMS alerts."
+  ],
+  "form_tips": [
+   "Name must match your ID exactly.",
+   "Never share OTP, PIN or CVV with anyone.",
+   "If you have no PAN, ask for Form 60."
+  ],
+  "problems": [
+   {
+    "q": "I have no address proof",
+    "a": "Ask the branch about simplified KYC options for small accounts, or use the current-address option if your Aadhaar address is old."
+   },
+   {
+    "q": "Bank asks for extra fees to open the account",
+    "a": "Ask for the written fee schedule. Basic and Jan Dhan accounts should not need opening fees; complain to the branch manager or the RBI's complaint portal if needed."
+   }
+  ],
+  "sample_forms": [
+   {
+    "id": "bank",
+    "title": "Savings account opening + KYC form",
+    "links": [
+     "https://pmjdy.gov.in/",
+     "https://www.rbi.org.in/"
+    ],
+    "note": "Illustrative mock-up combining the usual sections of an account opening form. The PMJDY site provides its official form; the RBI page explains the KYC rules and is not a form. All values are fictional.",
+    "fields": [
+     {
+      "l": "Name of account holder",
+      "ex": "ASHA KUMAR",
+      "h": "As on identity document",
+      "req": true
+     },
+     {
+      "l": "Father's / Spouse's name",
+      "ex": "RAMESH KUMAR",
+      "h": "As on documents",
+      "req": true
+     },
+     {
+      "l": "Date of birth",
+      "ex": "14/08/1998",
+      "h": "DD/MM/YYYY",
+      "req": true
+     },
+     {
+      "l": "Residential address",
+      "ex": "12 Gandhi Street, Adyar, Chennai, Tamil Nadu 600020",
+      "h": "Current address with PIN code",
+      "x": "Attach proof if it differs from the ID.",
+      "req": true
+     },
+     {
+      "l": "Mobile number",
+      "ex": "9XXXXXXXXX",
+      "h": "Receives OTP and alerts",
+      "req": true
+     },
+     {
+      "l": "Identity proof",
+      "ex": "Aadhaar (officially valid document)",
+      "h": "Tick which document you attach",
+      "req": true
+     },
+     {
+      "l": "PAN / Form 60",
+      "ex": "ABCDE1234F (or 'Form 60')",
+      "h": "Give PAN if you have it, otherwise Form 60",
+      "req": true
+     },
+     {
+      "l": "Occupation / Source of funds",
+      "ex": "Salaried",
+      "h": "Choose from the list",
+      "req": true
+     },
+     {
+      "l": "Nominee",
+      "ex": "RAMESH KUMAR, Father, 02/03/1965",
+      "h": "Name, relationship, date of birth",
+      "req": true
+     },
+     {
+      "l": "Signature",
+      "ex": "(your signature)",
+      "h": "Sign exactly as you will in future",
+      "x": "Banks compare this for cheques and withdrawals.",
+      "req": true
+     }
+    ]
+   }
+  ],
+  "official_links": [
+   {
+    "label": "PM Jan Dhan Yojana",
+    "url": "https://pmjdy.gov.in/"
+   },
+   {
+    "label": "Reserve Bank of India",
+    "url": "https://www.rbi.org.in/"
+   }
+  ],
+  "last_verified": null
+ },
+ {
+  "id": "pan-correction",
+  "title": "Correct or reprint your PAN card",
+  "category": "PAN",
+  "summary": "Fix a wrong name, date of birth or address on your PAN, or order a reprint. Your PAN number stays the same.",
+  "tags": [
+   "pan",
+   "correction",
+   "reprint",
+   "name change",
+   "marriage",
+   "update"
+  ],
+  "overview": {
+   "what": "A correction request updates the details printed on your existing PAN, or reprints a lost card. Your 10-character PAN never changes.",
+   "who": "PAN holders whose details are wrong, or have changed (marriage, new address, spelling errors).",
+   "how_it_works": [
+    "You apply on Protean (NSDL) or UTIITSL using the option for changes or correction in existing PAN data.",
+    "You give your PAN, the new details and proof for each change (or Aadhaar e-KYC where offered).",
+    "The department updates its record and issues a new e-PAN, and a card if requested."
+   ],
+   "time": "e-PAN usually within days; a card by post in a few weeks.",
+   "cost": "A fee applies and is shown before payment. Pay only on the official gateway."
+  },
+  "before_you_start": [
+   "Keep your PAN number and a copy of the card.",
+   "List exactly which fields are wrong.",
+   "Collect proof for each change, e.g. marriage certificate or gazette notice for a name change, address proof for a new address.",
+   "Check Aadhaar already shows the correct details; mismatches cause rejection."
+  ],
+  "steps": [
+   {
+    "t": "List what must change",
+    "d": "Compare the PAN with Aadhaar and your documents. Write down each wrong field and the correct value.",
+    "why": "Every change needs its own proof, so a clear list saves rejections.",
+    "watch": "Do not change fields that are already right; extra changes slow things down."
+   },
+   {
+    "t": "Open the official PAN service site",
+    "d": "Type the Protean (NSDL) or UTIITSL address yourself and choose 'Changes or Correction in existing PAN data'.",
+    "why": "Only these sites process PAN corrections.",
+    "watch": "Ignore agents and ads asking extra money."
+   },
+   {
+    "t": "Enter your PAN and tick only the rows to change",
+    "d": "Fill the form (see sample). Fill the new value only in rows you are changing, in CAPITAL LETTERS.",
+    "why": "Rows left blank stay as they are.",
+    "watch": "Name must follow your proof document spelling."
+   },
+   {
+    "t": "Attach proof or use e-KYC",
+    "d": "Upload clear scans of the proof documents, or use Aadhaar e-KYC if the site offers it, and verify with OTP.",
+    "why": "Proof lets the officer verify the change.",
+    "watch": "Scans must be readable and within the size limit shown on the site."
+   },
+   {
+    "t": "Pay the fee and keep the acknowledgement",
+    "d": "Pay on the official gateway and save the acknowledgement number.",
+    "why": "You need it for tracking.",
+    "watch": "Do not pay anyone by UPI to 'speed up'."
+   },
+   {
+    "t": "Track and download the corrected PAN",
+    "d": "Track with the acknowledgement number, download the new e-PAN, and tell your bank and employer.",
+    "why": "Institutions must update their records.",
+    "watch": "If the PAN–Aadhaar link shows an error afterwards, re-check it."
+   }
+  ],
+  "documents": [
+   "PAN number or copy of card",
+   "Proof for each changed detail",
+   "Aadhaar",
+   "Passport-size photo and signature only if you are changing them"
+  ],
+  "form_tips": [
+   "Change only what is wrong.",
+   "Use the same spelling as the proof document.",
+   "Keep the acknowledgement until you receive the new PAN."
+  ],
+  "after": [
+   "Update your bank, employer and demat account with the corrected PAN.",
+   "Check the PAN–Aadhaar link status again."
+  ],
+  "problems": [
+   {
+    "q": "Rejected for a mismatch",
+    "a": "Read the rejection reason, fix the wrong record (Aadhaar or PAN), and apply again with proof."
+   },
+   {
+    "q": "Name changed after marriage",
+    "a": "Apply for correction with the marriage certificate or gazette notification as proof of name change."
+   },
+   {
+    "q": "Card never arrived",
+    "a": "Track using the acknowledgement number, then ask for a reprint if the status shows dispatched but not received."
+   }
+  ],
+  "sample_forms": [
+   {
+    "id": "pcorr",
+    "title": "PAN correction / reprint request",
+    "links": [
+     "https://www.onlineservices.nsdl.com/paam/requestAndDownloadEPAN.html",
+     "https://www.pan.utiitsl.com/PAN/"
+    ],
+    "note": "Illustrative mock-up, not the official form; the real layout may differ. All values are fictional.",
+    "fields": [
+     {
+      "l": "Existing PAN",
+      "ex": "ABCDE1234F",
+      "h": "Your current PAN",
+      "req": true
+     },
+     {
+      "l": "Request type",
+      "ex": "Changes or Correction",
+      "h": "Choose correction, or reprint only",
+      "req": true
+     },
+     {
+      "l": "Name (correct spelling)",
+      "ex": "ASHA KUMAR",
+      "h": "Exactly as in your proof",
+      "req": true,
+      "x": "Titles like Mrs/Dr are not entered."
+     },
+     {
+      "l": "Date of birth",
+      "ex": "14/08/1998",
+      "h": "DD/MM/YYYY",
+      "req": true,
+      "x": "Needs a proof of birth date if it is changing."
+     },
+     {
+      "l": "Address",
+      "ex": "12 Gandhi Street, Adyar, Chennai, Tamil Nadu 600020",
+      "h": "New address with PIN code",
+      "req": true
+     },
+     {
+      "l": "Proof document",
+      "ex": "Aadhaar / Marriage certificate",
+      "h": "Select the proof you attach",
+      "req": true
+     },
+     {
+      "l": "Mobile and e-mail",
+      "ex": "9XXXXXXXXX · asha.kumar@example.com",
+      "h": "For OTP and updates",
+      "req": true
+     },
+     {
+      "l": "Payment mode",
+      "ex": "Net banking / UPI on official gateway",
+      "h": "Pay inside the portal only",
+      "req": true
+     }
+    ]
+   }
+  ],
+  "official_links": [
+   {
+    "label": "Protean (NSDL) PAN services",
+    "url": "https://www.onlineservices.nsdl.com/paam/requestAndDownloadEPAN.html"
+   },
+   {
+    "label": "UTIITSL PAN services",
+    "url": "https://www.pan.utiitsl.com/PAN/"
+   }
+  ],
+  "last_verified": null
+ },
+ {
+  "id": "aadhaar-update",
+  "title": "Update your Aadhaar (address, name, mobile)",
+  "category": "Aadhaar",
+  "summary": "Change the address online, and know which updates need a visit to an Aadhaar centre.",
+  "tags": [
+   "aadhaar",
+   "update",
+   "address",
+   "mobile",
+   "name",
+   "correction"
+  ],
+  "overview": {
+   "what": "An update keeps your Aadhaar details current. Address can usually be updated online; mobile number, photo and fingerprints need an in-person visit.",
+   "who": "Anyone whose Aadhaar address, name, date of birth, gender or mobile number is wrong or has changed.",
+   "how_it_works": [
+    "Login to myAadhaar with your Aadhaar number and OTP on your linked mobile.",
+    "Choose what to update and upload a supporting document.",
+    "UIDAI verifies and sends a request number; you download the updated e-Aadhaar once approved."
+   ],
+   "time": "Request is submitted in minutes; approval can take days.",
+   "cost": "Online document upload may be free for a period and in-person updates carry a fee. Check the current fee on the UIDAI site."
+  },
+  "before_you_start": [
+   "Keep your Aadhaar-linked mobile with you.",
+   "Scan the proof document, clear and in the accepted format and size.",
+   "Decide: online (address) or centre (mobile, biometrics).",
+   "Check the limit on how many times name and date of birth can be updated."
+  ],
+  "steps": [
+   {
+    "t": "Decide online or centre",
+    "d": "Address and documents: online. Mobile, photo, fingerprints, iris: Aadhaar centre.",
+    "why": "Biometric and mobile updates need your physical presence.",
+    "watch": "Do not give OTPs to 'update agents'."
+   },
+   {
+    "t": "Open myAadhaar",
+    "d": "Type myaadhaar.uidai.gov.in, click Login and enter your Aadhaar number, captcha and OTP.",
+    "why": "This is the official self-service portal.",
+    "watch": "Check the padlock and the .gov.in address."
+   },
+   {
+    "t": "Choose the update",
+    "d": "Select 'Update Aadhaar (Online)' then 'Address'. Review the details shown.",
+    "why": "Only the field you choose is changed.",
+    "watch": "Name and DOB changes have limits; read the warning."
+   },
+   {
+    "t": "Enter the new details and upload proof",
+    "d": "Fill the new address as in your proof and upload the document.",
+    "why": "The officer matches the address to the proof.",
+    "watch": "Use a proof in your name, or follow the site's rules for family-member proofs."
+   },
+   {
+    "t": "Submit and note the request number",
+    "d": "Submit and save the Update Request Number (URN).",
+    "why": "Needed to track status.",
+    "watch": "Take a screenshot; the page does not repeat it."
+   },
+   {
+    "t": "Check status and download",
+    "d": "Track with URN and download the updated e-Aadhaar.",
+    "why": "Use it wherever Aadhaar is needed.",
+    "watch": "Update your address with PAN and bank afterwards."
+   }
+  ],
+  "documents": [
+   "Aadhaar number and linked mobile",
+   "Proof of address / name / DOB as needed",
+   "Scanned copy within size limit"
+  ],
+  "form_tips": [
+   "Update only what is wrong.",
+   "Copy the address exactly as on the proof.",
+   "Do not pay an outside agent for online updates."
+  ],
+  "after": [
+   "Download the updated e-Aadhaar and store in DigiLocker.",
+   "Inform your bank and PAN records of the new address."
+  ],
+  "problems": [
+   {
+    "q": "No OTP on mobile",
+    "a": "Your mobile is not linked. Visit an Aadhaar centre and update it first."
+   },
+   {
+    "q": "Update rejected",
+    "a": "Read the reason, usually a blurry document or mismatched address, and resubmit with a better proof."
+   },
+   {
+    "q": "Name change limit reached",
+    "a": "You must visit an Aadhaar centre or the regional office with documents; follow the guidance on the UIDAI site."
+   }
+  ],
+  "sample_forms": [
+   {
+    "id": "aupd",
+    "title": "Aadhaar update request (online)",
+    "links": [
+     "https://myaadhaar.uidai.gov.in/",
+     "https://uidai.gov.in/"
+    ],
+    "note": "Illustrative mock-up, not the official form; the real layout may differ. All values are fictional.",
+    "fields": [
+     {
+      "l": "Aadhaar number",
+      "ex": "XXXX XXXX 1234",
+      "h": "12 digits",
+      "req": true
+     },
+     {
+      "l": "OTP",
+      "ex": "6-digit code",
+      "h": "Sent to the linked mobile",
+      "req": true
+     },
+     {
+      "l": "What to update",
+      "ex": "Address",
+      "h": "Choose one",
+      "req": true
+     },
+     {
+      "l": "New address",
+      "ex": "12 Gandhi Street, Adyar, Chennai, Tamil Nadu 600020",
+      "h": "Same as your proof, with PIN",
+      "req": true
+     },
+     {
+      "l": "Supporting document",
+      "ex": "Rental agreement / Utility bill",
+      "h": "Choose from the accepted list",
+      "req": true
+     },
+     {
+      "l": "Upload",
+      "ex": "scan.pdf",
+      "h": "JPEG/PDF within the size shown",
+      "req": true,
+      "x": "Blurry photos are rejected."
+     },
+     {
+      "l": "Consent",
+      "ex": "✔ I confirm the details",
+      "h": "Tick after checking",
+      "req": true
+     }
+    ]
+   }
+  ],
+  "official_links": [
+   {
+    "label": "myAadhaar portal",
+    "url": "https://myaadhaar.uidai.gov.in/"
+   },
+   {
+    "label": "UIDAI",
+    "url": "https://uidai.gov.in/"
+   }
+  ],
+  "last_verified": null
+ },
+ {
+  "id": "digilocker-setup",
+  "title": "Set up DigiLocker and keep documents safe",
+  "category": "Digital",
+  "summary": "Create a free DigiLocker account and fetch your Aadhaar, PAN and other documents as valid digital copies.",
+  "tags": [
+   "digilocker",
+   "documents",
+   "aadhaar",
+   "pan",
+   "digital",
+   "e-documents"
+  ],
+  "overview": {
+   "what": "DigiLocker is the government's digital document wallet. Documents fetched from the issuer are treated as valid copies by many organisations.",
+   "who": "Anyone with a mobile number; linking Aadhaar gives access to more documents.",
+   "how_it_works": [
+    "Sign up with your mobile number and OTP.",
+    "Set a username and a 6-digit security PIN, and link Aadhaar.",
+    "Fetch issued documents (Aadhaar, PAN, driving licence, marksheets) and share links when needed."
+   ],
+   "time": "About 10 minutes.",
+   "cost": "Free."
+  },
+  "before_you_start": [
+   "Have your Aadhaar and its linked mobile ready.",
+   "Choose a 6-digit security PIN you will remember but others cannot guess.",
+   "Install the app only from your phone's official store."
+  ],
+  "steps": [
+   {
+    "t": "Open the official site or app",
+    "d": "Go to digilocker.gov.in or install the official app from Google Play/App Store.",
+    "why": "Fake apps copy the look.",
+    "watch": "Check the publisher name."
+   },
+   {
+    "t": "Sign up",
+    "d": "Choose Sign Up, enter your Aadhaar name, birth date, gender, mobile, 6-digit PIN and username, then verify the OTP.",
+    "why": "Your account is tied to your mobile.",
+    "watch": "Spell your name as on Aadhaar."
+   },
+   {
+    "t": "Link and verify Aadhaar",
+    "d": "Enter Aadhaar and confirm with OTP so your issued documents show up.",
+    "why": "This unlocks Aadhaar and other document fetching.",
+    "watch": "Never share the PIN or OTP."
+   },
+   {
+    "t": "Fetch documents",
+    "d": "Open 'Issued Documents', pick the issuer (e.g. Income Tax Department for PAN), enter details and Fetch.",
+    "why": "The document stays linked to the issuer.",
+    "watch": "If a document is missing, the issuer may not be connected for that card."
+   },
+   {
+    "t": "Share and download safely",
+    "d": "Use 'Share' to give a time-limited link instead of sending the file by chat.",
+    "why": "Limits exposure of your documents.",
+    "watch": "Delete shared links you no longer need."
+   }
+  ],
+  "documents": [
+   "Aadhaar number",
+   "Mobile linked to Aadhaar",
+   "E-mail (optional)"
+  ],
+  "form_tips": [
+   "Use a PIN not based on birth year.",
+   "Use only official apps.",
+   "Log out on shared computers."
+  ],
+  "after": [
+   "Add PAN, driving licence and marksheets.",
+   "Use DigiLocker copies when a bank or office accepts them."
+  ],
+  "problems": [
+   {
+    "q": "OTP not received",
+    "a": "Check network and mobile link to Aadhaar; request again after a minute."
+   },
+   {
+    "q": "Document not found",
+    "a": "Re-check the number format; the issuer may not support that document in DigiLocker."
+   },
+   {
+    "q": "Forgot PIN",
+    "a": "Use 'Forgot security PIN' and verify with OTP."
+   }
+  ],
+  "sample_forms": [
+   {
+    "id": "dgl",
+    "title": "DigiLocker sign-up form",
+    "links": [
+     "https://www.digilocker.gov.in/"
+    ],
+    "note": "Illustrative mock-up, not the official form; the real layout may differ. All values are fictional.",
+    "fields": [
+     {
+      "l": "Mobile number",
+      "ex": "9XXXXXXXXX",
+      "h": "Your own number",
+      "req": true
+     },
+     {
+      "l": "OTP",
+      "ex": "6-digit code",
+      "h": "Sent by SMS",
+      "req": true
+     },
+     {
+      "l": "Name as per Aadhaar",
+      "ex": "ASHA KUMAR",
+      "h": "Copy exactly",
+      "req": true
+     },
+     {
+      "l": "Date of birth",
+      "ex": "14/08/1998",
+      "h": "DD/MM/YYYY",
+      "req": true
+     },
+     {
+      "l": "Gender",
+      "ex": "Female",
+      "h": "As on Aadhaar",
+      "req": true
+     },
+     {
+      "l": "Username",
+      "ex": "asha.kumar98",
+      "h": "Letters and numbers",
+      "req": true
+     },
+     {
+      "l": "6-digit security PIN",
+      "ex": "●●●●●●",
+      "h": "Easy for you, hard to guess",
+      "req": true
+     },
+     {
+      "l": "Aadhaar number",
+      "ex": "XXXX XXXX 1234",
+      "h": "Enter only on the official site",
+      "req": true
+     }
+    ]
+   }
+  ],
+  "official_links": [
+   {
+    "label": "DigiLocker",
+    "url": "https://www.digilocker.gov.in/"
+   }
+  ],
+  "last_verified": null
+ },
+ {
+  "id": "passport-apply",
+  "title": "Apply for a new Indian passport",
+  "category": "Travel",
+  "summary": "Step-by-step: register on Passport Seva, fill the application, pay, book an appointment and complete police verification.",
+  "tags": [
+   "passport",
+   "travel",
+   "passport seva",
+   "appointment",
+   "police verification"
+  ],
+  "overview": {
+   "what": "A passport is your travel document and a strong ID proof. Applications are made through the Passport Seva portal and finished at a Passport Seva Kendra (PSK).",
+   "who": "Indian citizens; minors apply with parents.",
+   "how_it_works": [
+    "Register on the Passport Seva portal and log in.",
+    "Fill the application, pay online and book an appointment at a PSK or Post Office PSK.",
+    "Visit with original documents for checks and biometrics; police verification follows; passport is dispatched by post."
+   ],
+   "time": "Often a few weeks; faster for Tatkal. Check the portal for current timelines.",
+   "cost": "Fee depends on booklet size and mode (normal/Tatkal); the portal shows the amount."
+  },
+  "before_you_start": [
+   "Gather proof of address, date of birth and citizenship; the portal lists accepted ones.",
+   "Have e-mail and mobile ready for registration.",
+   "Keep Aadhaar and PAN handy (if you have them).",
+   "Use only the official portal; middlemen are not needed."
+  ],
+  "steps": [
+   {
+    "t": "Register",
+    "d": "On the Passport Seva portal choose 'Register Now', pick the nearest passport office, and set login ID and password.",
+    "why": "Creates your applicant account.",
+    "watch": "Use your own e-mail; replies come here."
+   },
+   {
+    "t": "Log in and start the application",
+    "d": "Choose 'Apply for Fresh Passport / Re-issue of Passport'. Fill the online form or upload a filled offline form.",
+    "why": "The form captures your passport details.",
+    "watch": "Fill names exactly as in your proofs."
+   },
+   {
+    "t": "Fill the details",
+    "d": "Complete personal, family, address, education and emergency contact sections (see the sample).",
+    "why": "Used for police verification and the passport booklet.",
+    "watch": "Do not leave mandatory fields blank; the portal blocks submission."
+   },
+   {
+    "t": "Pay and book an appointment",
+    "d": "Pay the fee online and choose a PSK/POPSK date and time. Print the receipt.",
+    "why": "The receipt is needed at the centre.",
+    "watch": "Appointments are free of extra charge on the portal."
+   },
+   {
+    "t": "Visit the centre",
+    "d": "Take the originals and photocopies. Get documents checked, photo and fingerprints taken.",
+    "why": "Final verification.",
+    "watch": "Arrive 15 minutes early."
+   },
+   {
+    "t": "Police verification and dispatch",
+    "d": "The police may visit or ask you to visit. Track status; the passport arrives by Speed Post.",
+    "why": "Required before printing.",
+    "watch": "Respond quickly to any message from the passport office."
+   }
+  ],
+  "documents": [
+   "Proof of address (e.g. Aadhaar)",
+   "Proof of date of birth",
+   "Passport-size photo only if asked",
+   "Appointment receipt"
+  ],
+  "form_tips": [
+   "Names must match across documents.",
+   "Do not select options you do not understand; use the portal's help text.",
+   "Print the appointment receipt."
+  ],
+  "after": [
+   "Track on the portal.",
+   "Sign the passport when received."
+  ],
+  "problems": [
+   {
+    "q": "Appointment not available",
+    "a": "Check again later, or try another nearby PSK/POPSK."
+   },
+   {
+    "q": "Police verification delayed",
+    "a": "Call or visit the local police station with your file number; or use the portal's 'track' option."
+   },
+   {
+    "q": "Documents mismatch",
+    "a": "Correct the wrong document first, then apply."
+   }
+  ],
+  "sample_forms": [
+   {
+    "id": "pass",
+    "title": "Passport application (simplified)",
+    "links": [
+     "https://www.passportindia.gov.in/"
+    ],
+    "note": "Illustrative mock-up, not the official form; the real layout may differ. All values are fictional.",
+    "fields": [
+     {
+      "l": "Type of application",
+      "ex": "Fresh passport",
+      "h": "Fresh / Re-issue",
+      "req": true
+     },
+     {
+      "l": "Given name and Surname",
+      "ex": "ASHA / KUMAR",
+      "h": "As in documents",
+      "req": true
+     },
+     {
+      "l": "Date and place of birth",
+      "ex": "14/08/1998 · Chennai",
+      "h": "DD/MM/YYYY",
+      "req": true
+     },
+     {
+      "l": "Marital status",
+      "ex": "Single",
+      "h": "As on documents",
+      "req": true
+     },
+     {
+      "l": "Father's / Mother's name",
+      "ex": "RAMESH KUMAR / SUMATHI KUMAR",
+      "h": "Compulsory",
+      "req": true
+     },
+     {
+      "l": "Present address",
+      "ex": "12 Gandhi Street, Adyar, Chennai, Tamil Nadu 600020",
+      "h": "With PIN",
+      "req": true
+     },
+     {
+      "l": "Educational qualification",
+      "ex": "Graduate",
+      "h": "Choose from list",
+      "req": true
+     },
+     {
+      "l": "Employment type",
+      "ex": "Private sector",
+      "h": "From list",
+      "req": true
+     },
+     {
+      "l": "Emergency contact",
+      "ex": "RAMESH KUMAR · 9XXXXXXXXX",
+      "h": "Someone reachable",
+      "req": true
+     },
+     {
+      "l": "Aadhaar / PAN (if any)",
+      "ex": "XXXX XXXX 1234 / ABCDE1234F",
+      "h": "Optional but helpful",
+      "req": false
+     }
+    ]
+   }
+  ],
+  "official_links": [
+   {
+    "label": "Passport Seva",
+    "url": "https://www.passportindia.gov.in/"
+   }
+  ],
+  "last_verified": null
+ },
+ {
+  "id": "voter-id",
+  "title": "Register as a voter (new Voter ID)",
+  "category": "Voting",
+  "summary": "Apply online for a new voter registration (Form 6) or correct details (Form 8).",
+  "tags": [
+   "voter id",
+   "epic",
+   "election",
+   "form 6",
+   "form 8",
+   "registration"
+  ],
+  "overview": {
+   "what": "A Voter ID (EPIC) lets you vote and is also a common identity proof. Registration is done through the Election Commission's voter portal.",
+   "who": "Indian citizens who have turned 18 by a qualifying date (the portal lists the dates).",
+   "how_it_works": [
+    "Create an account on the voter portal.",
+    "Fill Form 6 for new registration or Form 8 for corrections and shifting.",
+    "Election staff verify and you can download your e-EPIC once approved."
+   ],
+   "time": "Often a few weeks.",
+   "cost": "Free."
+  },
+  "before_you_start": [
+   "Know your constituency (use 'Search in electoral roll').",
+   "Keep age proof, address proof and a passport-size photo.",
+   "Have a mobile number for OTP."
+  ],
+  "steps": [
+   {
+    "t": "Check if you are already registered",
+    "d": "Search the electoral roll by name or EPIC number on the portal.",
+    "why": "Avoids duplicate entries.",
+    "watch": "Never register in two places."
+   },
+   {
+    "t": "Log in on the voter portal",
+    "d": "Go to voters.eci.gov.in and sign in with mobile and OTP.",
+    "why": "Creates your applicant profile.",
+    "watch": "Use the official site or app only."
+   },
+   {
+    "t": "Choose the form",
+    "d": "Pick Form 6 (new voter) or Form 8 (correction or shift).",
+    "why": "Different forms for different needs.",
+    "watch": "Wrong form choice leads to rejection."
+   },
+   {
+    "t": "Fill the details",
+    "d": "Enter name, relative's name, date of birth, address, mobile, and upload a photo and proofs (see sample).",
+    "why": "Used to place you in the right polling area.",
+    "watch": "Address must match proof."
+   },
+   {
+    "t": "Submit and track",
+    "d": "Submit, note the reference number, and track status. A booth-level officer may visit for verification.",
+    "why": "Confirms your residence.",
+    "watch": "Be available at the address."
+   },
+   {
+    "t": "Download e-EPIC",
+    "d": "When approved, download the digital voter card and print if needed.",
+    "why": "Valid as a digital ID.",
+    "watch": "Keep it safe; do not post online."
+   }
+  ],
+  "documents": [
+   "Proof of age (birth certificate, school certificate, etc.)",
+   "Address proof",
+   "Passport-size photo",
+   "Mobile number"
+  ],
+  "form_tips": [
+   "Spell your name as in age proof.",
+   "Pick the correct assembly constituency.",
+   "Use Form 8 to fix mistakes, not a new Form 6."
+  ],
+  "after": [
+   "Check your name on the roll before elections.",
+   "Know your polling booth."
+  ],
+  "problems": [
+   {
+    "q": "Application rejected",
+    "a": "Read the reason, usually missing proof or address not verified, and apply again."
+   },
+   {
+    "q": "Name misspelt on card",
+    "a": "Use Form 8 with a supporting document."
+   },
+   {
+    "q": "Shifted house",
+    "a": "Use Form 8 for shifting the registration."
+   }
+  ],
+  "sample_forms": [
+   {
+    "id": "voter",
+    "title": "Voter registration Form 6 (simplified)",
+    "links": [
+     "https://voters.eci.gov.in/"
+    ],
+    "note": "Illustrative mock-up, not the official form; the real layout may differ. All values are fictional.",
+    "fields": [
+     {
+      "l": "State and Assembly constituency",
+      "ex": "Tamil Nadu · (your constituency)",
+      "h": "Select from the list",
+      "req": true
+     },
+     {
+      "l": "Name and relative's name",
+      "ex": "ASHA KUMAR · RAMESH KUMAR",
+      "h": "As in proofs",
+      "req": true
+     },
+     {
+      "l": "Date of birth",
+      "ex": "14/08/1998",
+      "h": "Must show you are 18+ by a qualifying date",
+      "req": true
+     },
+     {
+      "l": "Gender",
+      "ex": "Female",
+      "h": "As on documents",
+      "req": true
+     },
+     {
+      "l": "Address",
+      "ex": "12 Gandhi Street, Adyar, Chennai, Tamil Nadu 600020",
+      "h": "With PIN",
+      "req": true
+     },
+     {
+      "l": "Mobile number",
+      "ex": "9XXXXXXXXX",
+      "h": "For OTP",
+      "req": true
+     },
+     {
+      "l": "Aadhaar number (optional)",
+      "ex": "XXXX XXXX 1234",
+      "h": "Optional",
+      "req": false,
+      "x": "Enter only on the official site."
+     },
+     {
+      "l": "Documents uploaded",
+      "ex": "Age proof, address proof, photo",
+      "h": "Clear scans",
+      "req": true
+     },
+     {
+      "l": "Declaration",
+      "ex": "✔ I confirm the information is true",
+      "h": "Tick and submit",
+      "req": true
+     }
+    ]
+   }
+  ],
+  "official_links": [
+   {
+    "label": "Voter Portal (Election Commission)",
+    "url": "https://voters.eci.gov.in/"
+   }
+  ],
+  "last_verified": null
+ },
+ {
+  "id": "epf-uan",
+  "title": "Activate your EPF UAN and check your PF",
+  "category": "Employment",
+  "summary": "Activate your Universal Account Number, link KYC and view or claim your provident fund online.",
+  "tags": [
+   "epf",
+   "uan",
+   "pf",
+   "provident fund",
+   "employee",
+   "claim"
+  ],
+  "overview": {
+   "what": "The UAN is a permanent 12-digit number for your PF account. It stays the same even when you change employers.",
+   "who": "Salaried employees covered by the Employees' Provident Fund.",
+   "how_it_works": [
+    "Your employer generates your UAN.",
+    "You activate it on the EPFO member portal using UAN, mobile and OTP.",
+    "You seed KYC (Aadhaar, bank, PAN), check passbook and claim online when eligible."
+   ],
+   "time": "Activation in minutes; claim settlement may take days to weeks.",
+   "cost": "Free for members."
+  },
+  "before_you_start": [
+   "Ask your employer for your UAN if you do not have it.",
+   "Keep Aadhaar-linked mobile handy.",
+   "Know your bank account details."
+  ],
+  "steps": [
+   {
+    "t": "Get your UAN",
+    "d": "Find it on your payslip or ask your employer.",
+    "why": "You need it for login.",
+    "watch": "Do not share UAN with callers."
+   },
+   {
+    "t": "Open the member portal",
+    "d": "Visit the official EPFO member portal (unifiedportal-mem.epfindia.gov.in) and choose 'Activate UAN'.",
+    "why": "Activation sets your password.",
+    "watch": "Check the website address."
+   },
+   {
+    "t": "Enter details and OTP",
+    "d": "Fill UAN, Aadhaar or member ID, name, date of birth, mobile, captcha and OTP.",
+    "why": "Verifies you.",
+    "watch": "Details must match employer records."
+   },
+   {
+    "t": "Set password and log in",
+    "d": "Create a strong password and log in.",
+    "why": "Protects your PF.",
+    "watch": "Do not reuse your bank password."
+   },
+   {
+    "t": "Complete KYC",
+    "d": "Under 'Manage → KYC' add Aadhaar, PAN and bank details.",
+    "why": "KYC is required for online claims.",
+    "watch": "Wait for employer approval where required."
+   },
+   {
+    "t": "View passbook or file a claim",
+    "d": "Use 'Member Passbook' or 'Online Services → Claim' when eligible.",
+    "why": "Shows balance and lets you withdraw.",
+    "watch": "Claim only on the official portal."
+   }
+  ],
+  "documents": [
+   "UAN",
+   "Aadhaar and linked mobile",
+   "Bank account details and PAN"
+  ],
+  "form_tips": [
+   "Names must match employer and Aadhaar records.",
+   "Use the same mobile number across PF, Aadhaar and bank."
+  ],
+  "after": [
+   "Check your passbook every few months.",
+   "Transfer PF when you change jobs."
+  ],
+  "problems": [
+   {
+    "q": "UAN not activated",
+    "a": "Check the details match your Aadhaar; ask your employer to correct the data."
+   },
+   {
+    "q": "Claim rejected",
+    "a": "Read the reason (usually KYC mismatch), fix KYC, then claim again."
+   },
+   {
+    "q": "Passbook empty",
+    "a": "New employers can take a month to deposit; ask your HR."
+   }
+  ],
+  "sample_forms": [
+   {
+    "id": "uan",
+    "title": "UAN activation page",
+    "links": [
+     "https://unifiedportal-mem.epfindia.gov.in/memberinterface/",
+     "https://www.epfindia.gov.in/"
+    ],
+    "note": "Illustrative mock-up, not the official form; the real layout may differ. All values are fictional.",
+    "fields": [
+     {
+      "l": "UAN",
+      "ex": "1XXXXXXXXXXX",
+      "h": "12-digit number",
+      "req": true
+     },
+     {
+      "l": "Name",
+      "ex": "ASHA KUMAR",
+      "h": "As in Aadhaar",
+      "req": true
+     },
+     {
+      "l": "Date of birth",
+      "ex": "14/08/1998",
+      "h": "DD/MM/YYYY",
+      "req": true
+     },
+     {
+      "l": "Mobile number",
+      "ex": "9XXXXXXXXX",
+      "h": "For OTP",
+      "req": true
+     },
+     {
+      "l": "Captcha",
+      "ex": "(letters shown)",
+      "h": "Type the characters",
+      "req": true
+     },
+     {
+      "l": "OTP",
+      "ex": "6-digit code",
+      "h": "From SMS",
+      "req": true
+     },
+     {
+      "l": "Password",
+      "ex": "(new strong password)",
+      "h": "8+ characters",
+      "req": true,
+      "x": "Use letters, numbers and symbols."
+     }
+    ]
+   }
+  ],
+  "official_links": [
+   {
+    "label": "EPFO Member Portal",
+    "url": "https://unifiedportal-mem.epfindia.gov.in/memberinterface/"
+   },
+   {
+    "label": "EPFO Home",
+    "url": "https://www.epfindia.gov.in/"
+   }
+  ],
+  "last_verified": null
+ },
+ {
+  "id": "cyber-fraud",
+  "title": "Report online fraud and protect yourself",
+  "category": "Safety",
+  "summary": "What to do within minutes if you lose money online, and how to avoid common scams.",
+  "tags": [
+   "fraud",
+   "scam",
+   "cyber crime",
+   "upi",
+   "otp",
+   "helpline",
+   "1930"
+  ],
+  "overview": {
+   "what": "Online fraud includes fake KYC calls, OTP theft, fake loan apps and UPI scams. Quick reporting can freeze stolen money.",
+   "who": "Anyone who has lost money, shared an OTP, or suspects a scam.",
+   "how_it_works": [
+    "Stop, then call your bank to block the card or UPI.",
+    "Call the national cyber crime helpline (1930) and report on the cybercrime portal.",
+    "Keep evidence and follow up with the bank and, if asked, the police."
+   ],
+   "time": "Report immediately; the first hour matters most.",
+   "cost": "Reporting is free."
+  },
+  "before_you_start": [
+   "Keep transaction ID, date, time and amount.",
+   "Screenshot chats, call numbers, UPI IDs, links.",
+   "Note your bank's helpline number."
+  ],
+  "steps": [
+   {
+    "t": "Stop all further payments",
+    "d": "Do not send any more money or share more OTPs. Hang up on the caller.",
+    "why": "Scammers ask for a second 'fee'.",
+    "watch": "Do not click links they send."
+   },
+   {
+    "t": "Call your bank",
+    "d": "Use the official number on your card or website to block cards, UPI and net banking.",
+    "why": "Blocks further misuse.",
+    "watch": "Do not use numbers found in search ads."
+   },
+   {
+    "t": "Call 1930",
+    "d": "Dial the national cyber crime helpline 1930 and give the details.",
+    "why": "They alert banks to freeze money.",
+    "watch": "Call as fast as possible."
+   },
+   {
+    "t": "File a complaint online",
+    "d": "Go to cybercrime.gov.in, choose 'Report financial fraud' or the right category, and fill the form (see sample).",
+    "why": "Creates an official record.",
+    "watch": "Give correct transaction details."
+   },
+   {
+    "t": "Keep evidence and follow up",
+    "d": "Save the acknowledgement, complaint number and screenshots. Follow up with your bank in writing.",
+    "why": "Needed for refunds and investigation.",
+    "watch": "Do not delete the chats."
+   },
+   {
+    "t": "Secure your accounts",
+    "d": "Change passwords, remove unknown apps, enable app lock and 2-step verification.",
+    "why": "Prevents repeat attacks.",
+    "watch": "Reinstall your banking app only from the official store."
+   }
+  ],
+  "documents": [
+   "Transaction ID / UTR",
+   "Screenshots of chats and numbers",
+   "Bank statement showing the debit"
+  ],
+  "form_tips": [
+   "Never share OTP, PIN, CVV or screen-share with anyone.",
+   "Banks never ask you to 'verify KYC' by phone call.",
+   "Do not click links in SMS about prizes or blocked accounts."
+  ],
+  "after": [
+   "Check your bank statement weekly for 2 months.",
+   "Warn family members about the scam type."
+  ],
+  "problems": [
+   {
+    "q": "Money debited but no confirmation",
+    "a": "Contact the bank with the transaction ID; it may be a failed payment reversal."
+   },
+   {
+    "q": "Caller claims to be from police or CBI",
+    "a": "Hang up. Real agencies do not demand payment or video calls to avoid 'arrest'."
+   },
+   {
+    "q": "Fake job or investment offer",
+    "a": "Do not pay any 'registration fee'; report on the portal."
+   }
+  ],
+  "sample_forms": [
+   {
+    "id": "cyber",
+    "title": "Cyber crime complaint (financial fraud)",
+    "links": [
+     "https://cybercrime.gov.in/"
+    ],
+    "note": "Illustrative mock-up, not the official form; the real layout may differ. All values are fictional.",
+    "fields": [
+     {
+      "l": "Category",
+      "ex": "Online financial fraud",
+      "h": "Choose the fraud type",
+      "req": true
+     },
+     {
+      "l": "Date and time",
+      "ex": "25/10/2026, 11:30",
+      "h": "When it happened",
+      "req": true
+     },
+     {
+      "l": "Amount lost",
+      "ex": "(amount in INR)",
+      "h": "Total money lost",
+      "req": true
+     },
+     {
+      "l": "Transaction ID / UTR",
+      "ex": "(from bank SMS)",
+      "h": "Exactly as shown",
+      "req": true
+     },
+     {
+      "l": "Fraudster's number / UPI ID / link",
+      "ex": "(copy exactly)",
+      "h": "As seen in chat",
+      "req": true
+     },
+     {
+      "l": "Your bank and last 4 digits of account",
+      "ex": "Example Bank · XXXX 1234",
+      "h": "Give only last 4 digits",
+      "req": true
+     },
+     {
+      "l": "What happened",
+      "ex": "Caller asked for OTP, then money was debited.",
+      "h": "Describe in simple steps",
+      "req": true
+     },
+     {
+      "l": "Evidence",
+      "ex": "Screenshots, statement",
+      "h": "Upload clear images",
+      "req": true
+     },
+     {
+      "l": "Your contact",
+      "ex": "asha.kumar@example.com · 9XXXXXXXXX",
+      "h": "So officers can reach you",
+      "req": true
+     }
+    ]
+   }
+  ],
+  "official_links": [
+   {
+    "label": "National Cyber Crime Reporting Portal",
+    "url": "https://cybercrime.gov.in/"
+   }
+  ],
+  "last_verified": null
+ }
+]
